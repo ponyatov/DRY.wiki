@@ -1,16 +1,22 @@
 digraph G {
 
     subgraph cluster_Back {
+        label="server-side session"
         model -> view -> sDOM
         controller -> model
 
         {rank = same; sDOM; view; }
+        {rank = same; model; controller; }
     }
 
     subgraph cluster_Front {
-        sDOM -> sync [label="document\nupdate"]
+        label="frontend"
+        sDOM -> queue [label="document\nupdate"]
+        queue-> sync
+        queue [label="priority\nqueue"]
         sync [label="sync\nengine"];
         sync -> DOM [label="rewrite"]
         sync -> controller [label="UI events"]
+        {rank = same; queue; sync; }
     }
 }
