@@ -6,4 +6,4 @@ PNG  = web-sync-engine.png
 all: $(PNG)
 
 %.png: %.dot
-	dot -Tpng $< $@
+	dot -Tpng -o $@ $<
