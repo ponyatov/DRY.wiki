@@ -6,7 +6,8 @@
 <details> 
 <summary></summary>
 graphviz
-digraph {
+
+digraph G {
     
     subgraph cluster_Back {
         model -> view -> sDOM
