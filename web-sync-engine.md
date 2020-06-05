@@ -2,7 +2,10 @@
 
 * https://forum.nim-lang.org/t/6280#39539
 
-![Alt text](https://g.gravizo.com/svg?
+![Alt text](https://g.gravizo.com/source/svg/plotit?https%3A%2F%2Fgithub.com%2Fponyatov%2FDRY%2Fwiki%2Fweb-sync-engine)
+
+```
+plotit
 digraph G {
     
     subgraph cluster_Back {
@@ -19,7 +22,9 @@ digraph G {
         sync -> controller [label="UI events"]
     }
 }
-)
+plotit
+```
+
 
 
 
