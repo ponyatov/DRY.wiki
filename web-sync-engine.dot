@@ -17,7 +17,8 @@ digraph G {
         queue-> sync
         sync [label="sync\nengine"];
         sync -> DOM [label="rewrite"]
-        sync -> controller [label="UI events"]
+        sync -> controller [label="UI events\leditable updates"]
+        DOM -> sync [label="editable\nelements"]
         {rank = same; queue; sync; }
     }
 }
