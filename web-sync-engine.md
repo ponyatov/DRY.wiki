@@ -3,7 +3,7 @@
 * https://forum.nim-lang.org/t/6280#39539
 
 ![](https://g.gravizo.com/source/graphviz?https%3A%2F%2Fgithub.com%2Fponyatov%2FDRY%2Fwiki%2Fweb-sync-engine#
-graphviz
+plotmark
 digraph G {
     
     subgraph cluster_Back {
@@ -20,7 +20,7 @@ digraph G {
         sync -> controller [label="UI events"]
     }
 }
-graphviz
+plotmark
 )
 
 
