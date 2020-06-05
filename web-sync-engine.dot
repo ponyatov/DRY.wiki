@@ -7,13 +7,13 @@ digraph G {
 
         {rank = same; sDOM; queue; }
         {rank = same; model; controller; }
+        sDOM -> queue [label="document\nupdate"]
         queue [label="AJAX\npriority\nqueue"]
     }
 
 
     subgraph cluster_Front {
         label="frontend"
-        sDOM -> queue [label="document\nupdate"]
         queue-> sync
         sync [label="sync\nengine"];
         sync -> DOM [label="rewrite"]
