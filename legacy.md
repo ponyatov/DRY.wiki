@@ -1,0 +1,3 @@
+# Legacy Hell of Fame
+
+Surprisingly, while we have GitHub about 20 years ago, the method of programming learning by reading and other's code analyzing still has no its primary place. Tutorials and textbooks are good, but I feel that some huge layer of complexity was not covered by teaching methodology. Legacy code is extra matters, but I never see any students including myself who was taught to rake legacy code as a special skill.
